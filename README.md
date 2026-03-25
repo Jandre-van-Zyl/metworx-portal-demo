@@ -96,13 +96,15 @@ npm run dev
 **Server (`server/.env`):**
 ```env
 PORT=5001
-MONGO_URI=mongodb://localhost:27017/metworxDB
-JWT_SECRET=your-secure-random-string-here
+# MongoDB connection (DO NOT commit real URI here)
+MONGO_URI=your_mongodb_connection_string_here
+# JWT secret (DO NOT commit real secret here)
+JWT_SECRET=your_very_long_random_secret_string_here
 JWT_EXPIRES=7d
 CORS_ORIGIN=http://localhost:5173
 UPLOAD_DIR=public/uploads
 ADMIN_EMAIL=admin@example.com
-ADMIN_PASSWORD=your-secure-password
+ADMIN_PASSWORD=your_admin_password
 NODE_ENV=development
 ```
 

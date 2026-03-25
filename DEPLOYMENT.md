@@ -36,11 +36,14 @@ This guide covers deploying the Metworx Portal to production environments.
 PORT=5001
 NODE_ENV=production
 
-# MongoDB (use managed service or secure connection)
-MONGO_URI=mongodb+srv://user:password@cluster.mongodb.net/metworxDB?retryWrites=true&w=majority
+# MongoDB (REPLACE with your actual connection string; do NOT commit credentials)
+# Examples:
+# Local: mongodb://localhost:27017/metworxDB
+# Atlas: mongodb+srv://username:password@cluster.mongodb.net/metworxDB?retryWrites=true&w=majority
+MONGO_URI=your_mongodb_connection_string_here
 
-# Security
-JWT_SECRET=your-very-long-random-secret-string-here-minimum-32-chars
+# Security (REPLACE with generated secrets)
+JWT_SECRET=your_very_long_random_secret_string_here
 JWT_EXPIRES=7d
 CORS_ORIGIN=https://yourdomain.com
 
