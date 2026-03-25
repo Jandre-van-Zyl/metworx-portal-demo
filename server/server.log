@@ -1,0 +1,12 @@
+(node:62221) [MONGOOSE] Warning: Duplicate schema index on {"code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✅ Connected to MongoDB
+ℹ️  Admin user already exists
+✅ Sites seeding completed
+✅ Categories seeding completed
+🌱 Seeding planning data...
+✅ Planning data seeding completed
+🌱 Seeding test data...
+✅ Test data seeding completed
+🚀 Server running at http://localhost:5001
+📊 Environment: development

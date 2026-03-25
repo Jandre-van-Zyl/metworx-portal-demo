@@ -1,0 +1,24 @@
+{
+    "compilerOptions": {
+      "target": "ES2022",
+      "lib": ["ES2022", "DOM", "DOM.Iterable"],
+      "module": "ESNext",
+  
+      // ✅ Vite-friendly module resolution
+      "moduleResolution": "Bundler",
+  
+      // ✅ Modern JSX transform (no need to import React in every file)
+      "jsx": "react-jsx",
+  
+      "strict": true,
+      "skipLibCheck": true,
+      "noEmit": true,
+      "resolveJsonModule": true,
+      "isolatedModules": true,
+  
+      // Helpful for Vite types
+      "types": ["vite/client"]
+    },
+    "include": ["src"]
+  }
+  

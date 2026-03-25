@@ -1,0 +1,14 @@
+{
+  "name": "metworx-portal",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently --names \"SERVER,CLIENT\" --prefix-colors \"blue,green\" \"npm run dev --prefix server\" \"npm run dev --prefix frontend\"",
+    "install:all": "npm install --prefix server && npm install --prefix frontend",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
